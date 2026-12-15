@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "barbie-big-city:block/gated_wall_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "barbie-big-city:block/gated_wall_pillar"
+    },
+    "axis=z": {
+      "model": "barbie-big-city:block/gated_wall_pillar_horizontal",
+      "x": 90
+    }
+  }
+}

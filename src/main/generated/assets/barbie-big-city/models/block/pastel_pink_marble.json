@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "barbie-big-city:block/pastel_pink_marble"
+  }
+}

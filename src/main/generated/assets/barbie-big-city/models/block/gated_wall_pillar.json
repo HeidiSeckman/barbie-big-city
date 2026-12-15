@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "barbie-big-city:block/gated_wall_pillar_top",
+    "side": "barbie-big-city:block/gated_wall_pillar"
+  }
+}
