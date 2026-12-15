@@ -316,10 +316,10 @@ public class BarbieCityGenerator {
             set(w, x + lean, y + h, z, ModBlocks.PALM_LOG.getDefaultState());
         }
         int tx = x + lean, ty = y + 9;
-        fill(w, tx - 1, ty, z - 1, tx + 1, ty + 1, z + 1, ModBlocks.PALM_LEAVES.getDefaultState());
+        fill(w, tx - 1, ty, z - 1, tx + 1, ty + 1, z + 1, ModBlocks.PALM_LEAVES.getDefaultState().with(LeavesBlock.PERSISTENT, true));
         set(w, tx + 1, ty - 1, z, Blocks.BROWN_CONCRETE.getDefaultState());
         for (int[] d : new int[][]{{1,0},{-1,0},{0,1},{0,-1},{1,1},{1,-1},{-1,1},{-1,-1}}) {
-            for (int r = 1; r <= 4; r++) set(w, tx + d[0] * r, ty + (r <= 2 ? 1 : (r == 3 ? 0 : -1)), z + d[1] * r, ModBlocks.PALM_LEAVES.getDefaultState());
+            for (int r = 1; r <= 4; r++) set(w, tx + d[0] * r, ty + (r <= 2 ? 1 : (r == 3 ? 0 : -1)), z + d[1] * r, ModBlocks.PALM_LEAVES.getDefaultState().with(LeavesBlock.PERSISTENT, true));
         }
     }
 
